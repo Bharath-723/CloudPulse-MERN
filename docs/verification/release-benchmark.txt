@@ -1,0 +1,21 @@
+{
+  rows: 100,
+  importMs: 3.401,
+  reportMs: 2.717,
+  forecastMs: 0.031,
+  responseBytes: 24126
+}
+{
+  rows: 1000,
+  importMs: 7.204,
+  reportMs: 7.289,
+  forecastMs: 0.185,
+  responseBytes: 243562
+}
+{
+  rows: 3000,
+  importMs: 15.489,
+  reportMs: 23.658,
+  forecastMs: 0.216,
+  responseBytes: 732698
+}

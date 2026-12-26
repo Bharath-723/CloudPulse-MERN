@@ -1,0 +1,174 @@
+> cloudpulse@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: workspace API with isolated MongoDB
+    # Subtest: CSV rejection returns safe metadata without changing MongoDB
+    ok 1 - CSV rejection returns safe metadata without changing MongoDB
+      ---
+      duration_ms: 124.2655
+      ...
+    # Subtest: import, replay and rollback
+    ok 2 - import, replay and rollback
+      ---
+      duration_ms: 104.9166
+      ...
+    # Subtest: transitions require ordered states and resolution notes
+    ok 3 - transitions require ordered states and resolution notes
+      ---
+      duration_ms: 87.2461
+      ...
+    # Subtest: simultaneous budget updates permit exactly one write
+    ok 4 - simultaneous budget updates permit exactly one write
+      ---
+      duration_ms: 24.0007
+      ...
+    # Subtest: late leap-day charge completes one explained anomaly
+    ok 5 - late leap-day charge completes one explained anomaly
+      ---
+      duration_ms: 35.5882
+      ...
+    1..5
+ok 1 - workspace API with isolated MongoDB
+  ---
+  duration_ms: 1668.2176
+  ...
+# Subtest: threshold at 11999 paise
+ok 2 - threshold at 11999 paise
+  ---
+  duration_ms: 3.3967
+  ...
+# Subtest: threshold at 12000 paise
+ok 3 - threshold at 12000 paise
+  ---
+  duration_ms: 0.2751
+  ...
+# Subtest: threshold at 14999 paise
+ok 4 - threshold at 14999 paise
+  ---
+  duration_ms: 0.1515
+  ...
+# Subtest: threshold at 15000 paise
+ok 5 - threshold at 15000 paise
+  ---
+  duration_ms: 0.1924
+  ...
+# Subtest: threshold at 19999 paise
+ok 6 - threshold at 19999 paise
+  ---
+  duration_ms: 0.3912
+  ...
+# Subtest: threshold at 20000 paise
+ok 7 - threshold at 20000 paise
+  ---
+  duration_ms: 0.1872
+  ...
+# Subtest: threshold at 29999 paise
+ok 8 - threshold at 29999 paise
+  ---
+  duration_ms: 0.2007
+  ...
+# Subtest: threshold at 30000 paise
+ok 9 - threshold at 30000 paise
+  ---
+  duration_ms: 0.1871
+  ...
+# Subtest: zero baseline and gaps do not trigger
+ok 10 - zero baseline and gaps do not trigger
+  ---
+  duration_ms: 0.5748
+  ...
+# Subtest: seven calendar days before 2026-05-02 explain a 260% increase
+ok 11 - seven calendar days before 2026-05-02 explain a 260% increase
+  ---
+  duration_ms: 0.8615
+  ...
+# Subtest: seven calendar days before 2027-01-01 explain a 260% increase
+ok 12 - seven calendar days before 2027-01-01 explain a 260% increase
+  ---
+  duration_ms: 0.8968
+  ...
+# Subtest: seven calendar days before 2028-02-29 explain a 260% increase
+ok 13 - seven calendar days before 2028-02-29 explain a 260% increase
+  ---
+  duration_ms: 0.2518
+  ...
+# Subtest: seven calendar days before 2028-03-01 explain a 260% increase
+ok 14 - seven calendar days before 2028-03-01 explain a 260% increase
+  ---
+  duration_ms: 0.3078
+  ...
+# Subtest: incomplete windows, zero sums, normal spend and anomalies are distinct
+ok 15 - incomplete windows, zero sums, normal spend and anomalies are distinct
+  ---
+  duration_ms: 2.0424
+  ...
+# Subtest: one paisa in the weekly sum cannot round up to the next severity
+ok 16 - one paisa in the weekly sum cannot round up to the next severity
+  ---
+  duration_ms: 0.6517
+  ...
+# Subtest: a fractional average never moves a charge into a higher band
+ok 17 - a fractional average never moves a charge into a higher band
+  ---
+  duration_ms: 0.3018
+  ...
+# Subtest: resources remain isolated and tied alerts have stable unique IDs
+ok 18 - resources remain isolated and tied alerts have stable unique IDs
+  ---
+  duration_ms: 11.2879
+  ...
+# Subtest: late CSV backfill and replay produce the same alert as ordered input
+ok 19 - late CSV backfill and replay produce the same alert as ordered input
+  ---
+  duration_ms: 5.9308
+  ...
+# Subtest: money precision and invalid values
+ok 20 - money precision and invalid values
+  ---
+  duration_ms: 0.3304
+  ...
+# Subtest: invalid second cost identifies the field and rolls back the whole import
+ok 21 - invalid second cost identifies the field and rolls back the whole import
+  ---
+  duration_ms: 3.7508
+  ...
+# Subtest: missing and invalid cells identify the exact CSV field
+ok 22 - missing and invalid cells identify the exact CSV field
+  ---
+  duration_ms: 2.9358
+  ...
+# Subtest: file and row errors avoid invented field names and parser details
+ok 23 - file and row errors avoid invented field names and parser details
+  ---
+  duration_ms: 1.5594
+  ...
+# Subtest: conflicts within one file identify the changed field and save nothing
+ok 24 - conflicts within one file identify the changed field and save nothing
+  ---
+  duration_ms: 2.163
+  ...
+# Subtest: budget validation keeps positive amounts in paise and rejects invalid amounts
+ok 25 - budget validation keeps positive amounts in paise and rejects invalid amounts
+  ---
+  duration_ms: 0.5048
+  ...
+# Subtest: sample report is deterministic and reimport is a no-op
+ok 26 - sample report is deterministic and reimport is a no-op
+  ---
+  duration_ms: 7.8769
+  ...
+# Subtest: invalid calendar dates and conflicting metadata
+ok 27 - invalid calendar dates and conflicting metadata
+  ---
+  duration_ms: 8.2083
+  ...
+1..27
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7891.7964

@@ -1,0 +1,275 @@
+> cloudpulse@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: workspace API with isolated MongoDB
+    # Subtest: CSV rejection returns safe metadata without changing MongoDB
+    ok 1 - CSV rejection returns safe metadata without changing MongoDB
+      ---
+      duration_ms: 89.7254
+      ...
+    # Subtest: import, replay and rollback
+    ok 2 - import, replay and rollback
+      ---
+      duration_ms: 91.799
+      ...
+    # Subtest: transitions require ordered states and resolution notes
+    ok 3 - transitions require ordered states and resolution notes
+      ---
+      duration_ms: 74.5383
+      ...
+    # Subtest: simultaneous budget updates permit exactly one write
+    ok 4 - simultaneous budget updates permit exactly one write
+      ---
+      duration_ms: 16.4202
+      ...
+    # Subtest: late leap-day charge completes one explained anomaly
+    ok 5 - late leap-day charge completes one explained anomaly
+      ---
+      duration_ms: 27.7478
+      ...
+    # Subtest: budget and warning persist in the same versioned write
+    ok 6 - budget and warning persist in the same versioned write
+      ---
+      duration_ms: 48.782
+      ...
+    1..6
+ok 1 - workspace API with isolated MongoDB
+  ---
+  duration_ms: 903.7608
+  ...
+# Subtest: half-up increase labels leave severity and numeric JSON unchanged
+ok 2 - half-up increase labels leave severity and numeric JSON unchanged
+  ---
+  duration_ms: 2.2707
+  ...
+# Subtest: threshold at 11999 paise
+ok 3 - threshold at 11999 paise
+  ---
+  duration_ms: 0.4015
+  ...
+# Subtest: threshold at 12000 paise
+ok 4 - threshold at 12000 paise
+  ---
+  duration_ms: 0.1785
+  ...
+# Subtest: threshold at 14999 paise
+ok 5 - threshold at 14999 paise
+  ---
+  duration_ms: 0.2145
+  ...
+# Subtest: threshold at 15000 paise
+ok 6 - threshold at 15000 paise
+  ---
+  duration_ms: 0.236
+  ...
+# Subtest: threshold at 19999 paise
+ok 7 - threshold at 19999 paise
+  ---
+  duration_ms: 0.1665
+  ...
+# Subtest: threshold at 20000 paise
+ok 8 - threshold at 20000 paise
+  ---
+  duration_ms: 0.2048
+  ...
+# Subtest: threshold at 29999 paise
+ok 9 - threshold at 29999 paise
+  ---
+  duration_ms: 0.1439
+  ...
+# Subtest: threshold at 30000 paise
+ok 10 - threshold at 30000 paise
+  ---
+  duration_ms: 0.3725
+  ...
+# Subtest: zero baseline and gaps do not trigger
+ok 11 - zero baseline and gaps do not trigger
+  ---
+  duration_ms: 1.0383
+  ...
+# Subtest: seven calendar days before 2026-05-02 explain a 260% increase
+ok 12 - seven calendar days before 2026-05-02 explain a 260% increase
+  ---
+  duration_ms: 0.4167
+  ...
+# Subtest: seven calendar days before 2027-01-01 explain a 260% increase
+ok 13 - seven calendar days before 2027-01-01 explain a 260% increase
+  ---
+  duration_ms: 0.1956
+  ...
+# Subtest: seven calendar days before 2028-02-29 explain a 260% increase
+ok 14 - seven calendar days before 2028-02-29 explain a 260% increase
+  ---
+  duration_ms: 0.1828
+  ...
+# Subtest: seven calendar days before 2028-03-01 explain a 260% increase
+ok 15 - seven calendar days before 2028-03-01 explain a 260% increase
+  ---
+  duration_ms: 0.1594
+  ...
+# Subtest: incomplete windows, zero sums, normal spend and anomalies are distinct
+ok 16 - incomplete windows, zero sums, normal spend and anomalies are distinct
+  ---
+  duration_ms: 0.982
+  ...
+# Subtest: one paisa in the weekly sum cannot round up to the next severity
+ok 17 - one paisa in the weekly sum cannot round up to the next severity
+  ---
+  duration_ms: 0.5135
+  ...
+# Subtest: a fractional average never moves a charge into a higher band
+ok 18 - a fractional average never moves a charge into a higher band
+  ---
+  duration_ms: 0.3745
+  ...
+# Subtest: resources remain isolated and tied alerts have stable unique IDs
+ok 19 - resources remain isolated and tied alerts have stable unique IDs
+  ---
+  duration_ms: 1.3763
+  ...
+# Subtest: late CSV backfill and replay produce the same alert as ordered input
+ok 20 - late CSV backfill and replay produce the same alert as ordered input
+  ---
+  duration_ms: 5.5548
+  ...
+# Subtest: money precision and invalid values
+ok 21 - money precision and invalid values
+  ---
+  duration_ms: 0.3649
+  ...
+# Subtest: invalid second cost identifies the field and rolls back the whole import
+ok 22 - invalid second cost identifies the field and rolls back the whole import
+  ---
+  duration_ms: 2.9306
+  ...
+# Subtest: missing and invalid cells identify the exact CSV field
+ok 23 - missing and invalid cells identify the exact CSV field
+  ---
+  duration_ms: 3.8409
+  ...
+# Subtest: file and row errors avoid invented field names and parser details
+ok 24 - file and row errors avoid invented field names and parser details
+  ---
+  duration_ms: 2.598
+  ...
+# Subtest: conflicts within one file identify the changed field and save nothing
+ok 25 - conflicts within one file identify the changed field and save nothing
+  ---
+  duration_ms: 1.1824
+  ...
+# Subtest: budget validation keeps positive amounts in paise and rejects invalid amounts
+ok 26 - budget validation keeps positive amounts in paise and rejects invalid amounts
+  ---
+  duration_ms: 0.5925
+  ...
+# Subtest: invalid warning settings leave amount, history and version unchanged
+ok 27 - invalid warning settings leave amount, history and version unchanged
+  ---
+  duration_ms: 0.7129
+  ...
+# Subtest: budget warnings are optional and isolated by month
+ok 28 - budget warnings are optional and isolated by month
+  ---
+  duration_ms: 0.2456
+  ...
+# Subtest: sample report is deterministic and reimport is a no-op
+ok 29 - sample report is deterministic and reimport is a no-op
+  ---
+  duration_ms: 7.9844
+  ...
+# Subtest: invalid calendar dates and conflicting metadata
+ok 30 - invalid calendar dates and conflicting metadata
+  ---
+  duration_ms: 9.1487
+  ...
+# Subtest: service shares round absolute ties half up and preserve boundary direction
+ok 31 - service shares round absolute ties half up and preserve boundary direction
+  ---
+  duration_ms: 1.3613
+  ...
+# Subtest: combined case-insensitive search, filters and reset
+ok 32 - combined case-insensitive search, filters and reset
+  ---
+  duration_ms: 2.6199
+  ...
+# Subtest: pagination follows filtering, clamps pages, and leaves source totals alone
+ok 33 - pagination follows filtering, clamps pages, and leaves source totals alone
+  ---
+  duration_ms: 0.8114
+  ...
+# Subtest: calendar data distinguishes gaps, dates outside the month and recorded zero
+ok 34 - calendar data distinguishes gaps, dates outside the month and recorded zero
+  ---
+  duration_ms: 0.1236
+  ...
+# Subtest: format paise, unknown values and boundary percentages
+ok 35 - format paise, unknown values and boundary percentages
+  ---
+  duration_ms: 0.5524
+  ...
+# Subtest: December utilization uses exact paise for display alone
+ok 36 - December utilization uses exact paise for display alone
+  ---
+  duration_ms: 1.9823
+  ...
+# Subtest: UTC calendar and complete coverage for 2027-02
+ok 37 - UTC calendar and complete coverage for 2027-02
+  ---
+  duration_ms: 0.3874
+  ...
+# Subtest: UTC calendar and complete coverage for 2028-02
+ok 38 - UTC calendar and complete coverage for 2028-02
+  ---
+  duration_ms: 0.1169
+  ...
+# Subtest: UTC calendar and complete coverage for 2028-04
+ok 39 - UTC calendar and complete coverage for 2028-04
+  ---
+  duration_ms: 0.0837
+  ...
+# Subtest: UTC calendar and complete coverage for 2027-12
+ok 40 - UTC calendar and complete coverage for 2027-12
+  ---
+  duration_ms: 0.1709
+  ...
+# Subtest: February 2028 acceptance case uses observed dates and integer paise
+ok 41 - February 2028 acceptance case uses observed dates and integer paise
+  ---
+  duration_ms: 0.1618
+  ...
+# Subtest: no data and recorded zero have different forecasts
+ok 42 - no data and recorded zero have different forecasts
+  ---
+  duration_ms: 0.1994
+  ...
+# Subtest: partial day, missing elapsed dates and future imports stay distinct
+ok 43 - partial day, missing elapsed dates and future imports stay distinct
+  ---
+  duration_ms: 0.7832
+  ...
+# Subtest: warning priority, equality, overrun and off by one paisa
+ok 44 - warning priority, equality, overrun and off by one paisa
+  ---
+  duration_ms: 0.8418
+  ...
+# Subtest: large amounts, overflow protection and invalid reference dates
+ok 45 - large amounts, overflow protection and invalid reference dates
+  ---
+  duration_ms: 0.9062
+  ...
+# Subtest: explorer pages and search do not change monthly finances
+ok 46 - explorer pages and search do not change monthly finances
+  ---
+  duration_ms: 1.1983
+  ...
+1..46
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5507.53
+Exit code: 0

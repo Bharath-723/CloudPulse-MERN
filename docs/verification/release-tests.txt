@@ -1,0 +1,71 @@
+
+> cloudpulse@1.0.0 test
+> node --test tests/*.test.js
+
+▶ workspace API with isolated MongoDB
+  ✔ CSV rejection returns safe metadata without changing MongoDB (76.044955ms)
+  ✔ import, replay and rollback (67.720482ms)
+  ✔ transitions require ordered states and resolution notes (51.209428ms)
+  ✔ simultaneous budget updates permit exactly one write (14.002206ms)
+  ✔ late leap-day charge completes one explained anomaly (23.728384ms)
+  ✔ budget and warning persist in the same versioned write (68.468173ms)
+  ✔ full history permits exact replay but rejects mutations (44.177291ms)
+✔ workspace API with isolated MongoDB (689.648384ms)
+✔ half-up increase labels leave severity and numeric JSON unchanged (8.617335ms)
+✔ threshold at 11999 paise (0.620065ms)
+✔ threshold at 12000 paise (0.272892ms)
+✔ threshold at 14999 paise (0.249737ms)
+✔ threshold at 15000 paise (0.307544ms)
+✔ threshold at 19999 paise (0.239151ms)
+✔ threshold at 20000 paise (0.243847ms)
+✔ threshold at 29999 paise (0.280714ms)
+✔ threshold at 30000 paise (0.457199ms)
+✔ zero baseline and gaps do not trigger (0.566425ms)
+✔ seven calendar days before 2026-05-02 explain a 260% increase (0.72248ms)
+✔ seven calendar days before 2027-01-01 explain a 260% increase (0.317569ms)
+✔ seven calendar days before 2028-02-29 explain a 260% increase (0.277919ms)
+✔ seven calendar days before 2028-03-01 explain a 260% increase (0.314855ms)
+✔ incomplete windows, zero sums, normal spend and anomalies are distinct (1.496887ms)
+✔ one paisa in the weekly sum cannot round up to the next severity (0.648579ms)
+✔ a fractional average never moves a charge into a higher band (0.415096ms)
+✔ resources remain isolated and tied alerts have stable unique IDs (2.008298ms)
+✔ late CSV backfill and replay produce the same alert as ordered input (12.390506ms)
+✔ money precision and invalid values (0.332802ms)
+✔ invalid second cost identifies the field and rolls back the whole import (3.019684ms)
+✔ missing and invalid cells identify the exact CSV field (3.722033ms)
+✔ file and row errors avoid invented field names and parser details (6.179814ms)
+✔ conflicts within one file identify the changed field and save nothing (5.887889ms)
+✔ budget validation keeps positive amounts in paise and rejects invalid amounts (1.53173ms)
+✔ invalid warning settings leave amount, history and version unchanged (0.874629ms)
+✔ budget warnings are optional and isolated by month (0.223336ms)
+✔ sample report is deterministic and reimport is a no-op (9.889394ms)
+✔ invalid calendar dates and conflicting metadata (2.622765ms)
+✔ service shares round absolute ties half up and preserve boundary direction (0.97507ms)
+✔ combined case-insensitive search, filters and reset (2.87112ms)
+✔ pagination follows filtering, clamps pages, and leaves source totals alone (2.270274ms)
+✔ calendar data distinguishes gaps, dates outside the month and recorded zero (0.302507ms)
+✔ format paise, unknown values and boundary percentages (0.633536ms)
+✔ December utilization uses exact paise for display alone (2.553841ms)
+✔ UTC calendar and complete coverage for 2027-02 (0.857483ms)
+✔ UTC calendar and complete coverage for 2028-02 (0.356237ms)
+✔ UTC calendar and complete coverage for 2028-04 (0.301174ms)
+✔ UTC calendar and complete coverage for 2027-12 (0.194373ms)
+✔ February 2028 acceptance case uses observed dates and integer paise (0.219331ms)
+✔ no data and recorded zero have different forecasts (0.248475ms)
+✔ partial day, missing elapsed dates and future imports stay distinct (1.182253ms)
+✔ warning priority, equality, overrun and off by one paisa (0.613645ms)
+✔ large amounts, overflow protection and invalid reference dates (1.182934ms)
+✔ explorer pages and search do not change monthly finances (3.229ms)
+✔ safe response handling 502 29 (5.647151ms)
+✔ safe response handling 200 0 (0.612974ms)
+✔ safe response handling 200 2 (0.426824ms)
+✔ safe response handling 500 18 (0.273612ms)
+✔ CSV correction survives the HTTP adapter (0.90153ms)
+ℹ tests 58
+ℹ suites 0
+ℹ pass 58
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1148.651877

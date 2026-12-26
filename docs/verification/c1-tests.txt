@@ -1,0 +1,109 @@
+> cloudpulse@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: workspace API with isolated MongoDB
+    # Subtest: CSV rejection returns safe metadata without changing MongoDB
+    ok 1 - CSV rejection returns safe metadata without changing MongoDB
+      ---
+      duration_ms: 154.9348
+      ...
+    # Subtest: import, replay and rollback
+    ok 2 - import, replay and rollback
+      ---
+      duration_ms: 74.0782
+      ...
+    # Subtest: transitions require ordered states and resolution notes
+    ok 3 - transitions require ordered states and resolution notes
+      ---
+      duration_ms: 54.4642
+      ...
+    # Subtest: simultaneous budget updates permit exactly one write
+    ok 4 - simultaneous budget updates permit exactly one write
+      ---
+      duration_ms: 14.8664
+      ...
+    1..4
+ok 1 - workspace API with isolated MongoDB
+  ---
+  duration_ms: 1016.369
+  ...
+# Subtest: threshold at 11999 paise
+ok 2 - threshold at 11999 paise
+  ---
+  duration_ms: 0.9826
+  ...
+# Subtest: threshold at 12000 paise
+ok 3 - threshold at 12000 paise
+  ---
+  duration_ms: 0.0838
+  ...
+# Subtest: threshold at 15000 paise
+ok 4 - threshold at 15000 paise
+  ---
+  duration_ms: 0.3251
+  ...
+# Subtest: threshold at 20000 paise
+ok 5 - threshold at 20000 paise
+  ---
+  duration_ms: 0.1462
+  ...
+# Subtest: threshold at 30000 paise
+ok 6 - threshold at 30000 paise
+  ---
+  duration_ms: 0.2411
+  ...
+# Subtest: zero baseline and gaps do not trigger
+ok 7 - zero baseline and gaps do not trigger
+  ---
+  duration_ms: 1.2497
+  ...
+# Subtest: money precision and invalid values
+ok 8 - money precision and invalid values
+  ---
+  duration_ms: 0.4267
+  ...
+# Subtest: invalid second cost identifies the field and rolls back the whole import
+ok 9 - invalid second cost identifies the field and rolls back the whole import
+  ---
+  duration_ms: 5.5218
+  ...
+# Subtest: missing and invalid cells identify the exact CSV field
+ok 10 - missing and invalid cells identify the exact CSV field
+  ---
+  duration_ms: 2.7169
+  ...
+# Subtest: file and row errors avoid invented field names and parser details
+ok 11 - file and row errors avoid invented field names and parser details
+  ---
+  duration_ms: 1.0125
+  ...
+# Subtest: conflicts within one file identify the changed field and save nothing
+ok 12 - conflicts within one file identify the changed field and save nothing
+  ---
+  duration_ms: 1.1364
+  ...
+# Subtest: budget validation keeps positive amounts in paise and rejects invalid amounts
+ok 13 - budget validation keeps positive amounts in paise and rejects invalid amounts
+  ---
+  duration_ms: 0.4517
+  ...
+# Subtest: sample report is deterministic and reimport is a no-op
+ok 14 - sample report is deterministic and reimport is a no-op
+  ---
+  duration_ms: 19.3705
+  ...
+# Subtest: invalid calendar dates and conflicting metadata
+ok 15 - invalid calendar dates and conflicting metadata
+  ---
+  duration_ms: 3.1583
+  ...
+1..15
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1800.6718

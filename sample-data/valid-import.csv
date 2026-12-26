@@ -1,0 +1,3 @@
+﻿date,resource,provider,service,cost
+2026-12-24,test-server,AWS,Compute,500
+2026-12-25,test-server,AWS,Compute,600

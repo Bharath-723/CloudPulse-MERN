@@ -1,0 +1,16 @@
+git : warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+At line:17 char:1
++ git diff --check 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+warning: in the working copy of 'client/charts.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'client/main.jsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'client/style.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/CODE0_USAGE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'server/app.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'server/domain.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/api.test.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/domain.test.js', LF will be replaced by CRLF the next time Git touches it
+Exit code: 0

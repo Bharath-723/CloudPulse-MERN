@@ -1,0 +1,25 @@
+{
+  "name": "cloudpulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build client --outDir ../dist --emptyOutDir",
+    "start": "node --env-file-if-exists=.env server/start.js",
+    "demo": "npm run build && node server/start.js --demo",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "express": "^5.3.0",
+    "lucide-react": "^0.545.0",
+    "mongodb": "7.9.0",
+    "mongodb-memory-server-core": "12.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^7.3.8"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
